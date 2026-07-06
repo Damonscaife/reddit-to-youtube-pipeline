@@ -1,0 +1,13 @@
+client_secrets.json
+token.json
+.env
+stories/
+shorts/
+longform/
+*.mp3
+*.wav
+*.mp4
+uploaded.json
+__pycache__/
+*.pyc
+.DS_Store
